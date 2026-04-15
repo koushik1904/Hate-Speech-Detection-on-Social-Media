@@ -1,0 +1,16 @@
+streamlit
+nltk
+matplotlib
+speechrecognition
+moviepy
+pillow
+numpy
+soundfile
+pydub
+opencv-python
+easyocr
+rapidfuzz
+scikit-learn
+pandas
+streamlit-webrtc
+openai-whisper
